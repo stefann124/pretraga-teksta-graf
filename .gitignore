@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Knjiga (autorska prava), graf koji se iz nje pravi i PDF rezultati pretrage
+*.pdf
+*.pkl
